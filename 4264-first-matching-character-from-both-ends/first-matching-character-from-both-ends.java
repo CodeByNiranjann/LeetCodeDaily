@@ -1,8 +1,6 @@
 class Solution {
     public int firstMatchingIndex(String s) {
-
         char ch[]=s.toCharArray();
-
         int l=0;
         int r=s.length()-1;
 
@@ -13,6 +11,6 @@ class Solution {
             l++;
             r--;
         }
-         return -1;
+        return -1;
     }
 }
